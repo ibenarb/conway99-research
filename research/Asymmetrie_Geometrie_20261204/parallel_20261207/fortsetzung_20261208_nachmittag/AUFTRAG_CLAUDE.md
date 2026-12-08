@@ -1,0 +1,13 @@
+# Arbeitsauftrag an Claude · Zwei Außenzeilen zugleich in Bahn 3
+
+**Entscheidungsfrage.** Gibt es im Strukturfall II der Doppeldiagonale in Bahn 3 beim Profil (a₂,b₂,γ) = (0,1,0) eine Belegung, die zusätzlich zu den bisherigen 16 exakten Zeilen auch X(1,9) und X(2,9) zugleich exakt erfüllt? Die sechs markierten Außenzeilen sind bei der Suche frei innerhalb der Fallbedingungen.
+
+**Normalform.** Es gelten y = X(0,2), z = X(1,3), u = X(0,3), v = X(1,2), w = X(4,6), w′ = X(5,7). Die Diagonalen yz und uv tragen die Spitzen w bzw. w′. In Fall II grenzt w außerdem an u. Die Definitionen von a₂, b₂ und γ und alle Adjazenzen stehen in der beiliegenden Falltabelle. Die 16 exakten Zeilen gehören zur Wurzel, den Labels 0 bis 8 und den sechs markierten Außenpunkten. Für eine exakte Zeile i gelten Grad 14 sowie für jedes j ≠ i genau 2 − Aᵢⱼ gemeinsame Nachbarn.
+
+1. Verwende eine gemeinsame symmetrische 0/1-Adjazenzmatrix im festen Wurzelrahmen und die Profilbedingungen. Fordere die beiden zusätzlichen Zeilen im selben Modell, einschließlich ihrer gegenseitigen Paargleichung. Die übrigen Kanten bleiben variabel. Leichtere Projektionen sind als Zwischenstufe geeignet, wenn die jeweils erzwungenen Paare angegeben sind.
+2. Nutze den alten Teilzeugen nur zur Kontrolle der Modellierung. Bei Festlegung seiner sechs Außenzeilen scheitert bereits X(2,9). Unter (0 3)(1 2) wandert der Fehler zu X(1,9). Den CNF-/RUP-Beleg findest Du im Paket. Jede zusätzliche Symmetriebrechung für die freie Suche braucht einen Nachweis, dass sie eine Lösung jeder zulässigen Bahn übrig lässt.
+3. Bei SAT liefere eine Kantenliste sowie einen separaten Prüfer, der Profil, Grade und sämtliche Paargleichungen der **18** geforderten Zeilen direkt nachzählt. Bei UNSAT liefere einen unabhängig prüfbaren Beweis einschließlich Instanz und Begründung, dass jeder vollständige Graph des Unterfalls das Modell erfüllt. Bei offenem Ergebnis gib die schärfste entschiedene Zwischenstufe und ihre Reichweite an. Ein Ausschluss dieses Unterfalls beträfe eine der elf Kombinationen.
+
+**Erwartete Rückgabe.** Ein ZIP mit Kurzbericht, Modellgenerator, kontrollierbarem Zeugen oder Beweis und reproduzierbarem Prüfaufruf. Ein positiver 18-Zeilen-Zeuge zeigt die gleichzeitige lokale Verträglichkeit. Bei einem negativen Ergebnis muss erkennbar sein, welche Zeilen variabel waren.
+
+**Beilagen.** Die ursprüngliche Falltabelle und das originale Beilagen-ZIP enthalten Modellgenerator, elf Eingangszeugen und die bisherigen Zertifikate. `GEGENPRUEFUNG.md`, `beleg_x29.py`, `symmetrie_x29.py` und die zugehörigen Eingaben dokumentieren den festen Zeugen. Zum Wiederholen dieser Gegenprüfung liegt das Original-ZIP unter dem vom Prüfprogramm erwarteten Namen bei.

@@ -1,0 +1,13 @@
+# Arbeitsauftrag an Ada · Sind genau 18 verfehlte Blockkanten möglich?
+
+**Ziel.** Kläre, ob sich die bewiesene Alternative auf „keine oder mindestens 19 verfehlte Blockkanten“ verschärfen lässt. Ein Teilergebnis ist wertvoll, wenn es einen der beiden folgenden Fälle vollständig entscheidet oder die verbleibenden Konfigurationen prüfbar eingrenzt.
+
+**Voraussetzungen.** Arbeite im hypothetischen vollständigen srg(99,14,1,2) mit verschiedenen nichtbenachbarten Wurzeln x und y, fester partnererhaltender Labelbijektion und erhaltenen zwölf Außensternkanten. Verwende dieselben Mengen O, P und denselben Adresstransport wie in `BEWEIS.md`. Zähle als b ungeordnete ursprüngliche Kanten in O, deren Bild eine Nichtkante ist. Vergleiche O mit f(O), auch wenn f(y) eine dritte Ecke ist. Starte bei b = 18.
+
+1. Behandle zuerst den Fall einer im Block unveränderten Zeile, die am Rand wechselt. Am Ende von `00_NACHTRAG_17.md` sind bereits h = 36 einfache gestörte Blockzeilen, ein alternierender Randvierzyklus, zwei Tauschzeilen und zehn O-Kontakte je Zykluspunkt abgeleitet. Untersuche die Zuordnung der 36 Zeilen zu den vier Randadressen vor und nach dem Wechsel. Nutze die Grenzen für gemeinsame Nachbarn von Randpunktpaaren und die Pflicht, verlorene und gewonnene Kontakte an jedem Punkt auszugleichen.
+2. Behandle getrennt den Fall ohne einen solchen reinen Randwechsel. Leite den Zahlenraum für gestörte Blockzeilen, gestörte Randpunkte und Mehrfachverluste aus den für diesen Fall gültigen Ungleichungen erneut her. Übertrage die Gleichheitsbedingungen des ersten Falls nur mit eigenem Beweis.
+3. Gib pro Fall entweder einen Beweis, eine erschöpfend geprüfte Liste verbleibender lokaler Konfigurationen oder einen expliziten lokalen Zeugen mit der ersten ungeprüften Bedingung ab. Ein Modell der Randinzidenzen belegt nur die Erfüllbarkeit dieser Bedingungen. Für eine allgemeine 19er-Schranke müssen beide Fälle und auch das mögliche dritte Bild von y gedeckt sein.
+
+**Erwartete Rückgabe.** Ein ZIP mit kurzer Aussage zur stärksten bewiesenen Schranke, Beweis mit den beiden Fällen und gegebenenfalls kleinem Prüfer, Eingabedaten und erwarteter Ausgabe. Falls b = 18 ganz entfällt, gib die aktualisierte Zahl der genügenden positiven Blockprüfungen an. Falls genau 18 offen bleibt, benenne die erste konkrete Paarbedingung, die zur Entscheidung fehlt.
+
+**Beilagen.** Der Auftrag enthält Adas Beweis, den geprüften Nachtrag zum Wert 17, die mathematischen Grundlagen und die mitgelieferten Kontrollgraphen und Prüfer. Die 243er dienen zur Kontrolle des Transports. Die Zahlen des Beweisziels beziehen sich auf den 99er.
