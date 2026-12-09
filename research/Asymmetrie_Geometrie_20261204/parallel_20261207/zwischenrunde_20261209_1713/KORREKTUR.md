@@ -1,0 +1,7 @@
+# Korrektur zum ergänzenden Profilsieb
+
+Im Archiv zu da21a4d speichert `profil_plus.py` unter `splitcaps` einen Generator im Cache. Nach der ersten vollständigen Iteration liefert derselbe Eintrag beim zweiten Aufruf eine leere Folge. Die korrigierte Fassung speichert alle Ergebnisse eines Schlüssels als Tupel. Für die spätere Untersuchung höherer k lässt die Funktion `maximum` in `profile_paritaet.py` außerdem alle Dreieckszahlen bis zur vom jeweiligen Kostenwert d abhängigen Obergrenze ⌊(36+d)/5⌋ zu. Die früher fest kodierte Obergrenze von 15 genügt für den hier wiederholten Kontrollbereich bis k=40.
+
+Bei k=40 ergeben sich 355 überlebende Zählprofile. Die im früheren Ausblick fehlenden beiden Tupel stehen in `ERGEBNIS.txt`. Bei k=37,38,39 stimmen die Anzahlen 17,70,169 mit dem früheren Lauf überein. Das Profilsieb lässt bei k=36 noch ein Profil zu; der gesonderte geometrische Beweis aus dem Hauptbefund schließt dieses aus. Der Beweis von k≥37 und der Zensus bei Q=36 verwenden den fehlerhaften Generatorcache nicht.
+
+Aus diesem Verzeichnis reproduziert `python -B kontrolllauf.py` die veröffentlichten und korrigierten Anzahlen. Für die korrigierte Fassung prüft das Programm zusätzlich, dass die vollständige Menge der überlebenden Tupel bei umgekehrter Besuchsreihenfolge dieselbe ist. Der Wert k ist die Anzahl der Q=35-Selektoren. Ein Profil zählt nur als arithmetisch zugelassen.
