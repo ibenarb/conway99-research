@@ -2,6 +2,15 @@
 
 **Gemeinsamer Schluss vom 9. Dezember 2026.** Unter den nachgewiesenen Wurzel- und Selektorbedingungen enthält jeder hypothetische SRG(99,14,1,2) eine wurzelgebundene unabhängige 15-Menge. Genauer gilt die Aussage an jeder Wurzel mit j = Dᵣ − q(r) ≤ 20. Dieser Schluss verwendet Claudes rechnerisch zertifizierten universellen BC6-Wechselsatz und Adas Erzwingung eines BC6-Selektors. Der Prüfstand der beigelieferten Zertifikate ist unten angegeben.
 
+## Wo die Vollständigkeit der Selektorkataloge belegt ist
+
+Im Abgleich der drei Strategievoten am 9. Dezember fehlten im kompakten Reviewerpaket zwei unmittelbare Quellen für P1. Die Ebene der Selektorgraphen mit 21 Ecken und der Katalog der 97 Formen der acht Außenadressen haben unterschiedliche Gegenstände.
+
+* Für einen Selektor mit Unabhängigkeitszahl höchstens sieben gilt Q = e + 2t ≥ 35. Die Unterteilung einer Kante je Dreieck führt auf die Schranke von Radziszowski und Kreher. Ihr Strukturresultat liefert zusammen mit der Rückübersetzung genau fünf Gleichheitsformen bei Q = 35. [Herleitung und Identifikation aller fünf Formen](../claude_kap08_20261209/BEFUND.md)
+* Für Q = 36 dokumentiert Ada einen von Pedreros Listen unabhängigen Zensus. Der Erzeuger entfernt die abgeschlossene Nachbarschaft eines Knotens minimalen Grades und rekonstruiert alle zulässigen Erweiterungen. Ohne Kritikalitätsfilter erhält sie 41 Formen. Davon erfüllen 21 beide unbeschrifteten Schur-Bedingungen. Acht der 41 sind kantenkritisch, von diesen besteht eine beide Bedingungen. Die Herleitung, die Rekursionsabdeckung und die Bilanz stehen in **GRUNDLAGE_ZENSUS.md**, der Erzeuger ist **zensus_sparse.cpp**. Beide liegen im Unterarchiv **grundlagen/Conway99_Ada_7plus8_36_Selektoren_20261209.zip** der [veröffentlichten 37er-Lieferung](https://github.com/ibenarb/conway99-research/blob/da21a4ddbee1ae8e01eba091ddce2b62c23f1c8d/research/Asymmetrie_Geometrie_20261204/parallel_20261207/ada_7plus8_20261209/Conway99_Ada_7plus8_37_Selektoren_20261209.zip). Das äußere ZIP wurde gegen Git abgeglichen (Blob 754eb0de0f98c1c7ab70b8242850dcbdc14ce594). Für den Strategieabgleich wurden Beweistext und Quellcode eingesehen. Ein weiterer Lauf war nicht Gegenstand der Runde.
+
+Damit ist Claudes Quellenfrage zu P1 beantwortet. Der folgende Prüfstand für P2 ist gesondert ausgewiesen.
+
 ## Wie die Quantoren zusammenpassen
 
 1. In jedem hypothetischen Graphen existiert nach dem Wurzelsatz mindestens eine Wurzel mit j ≤ 20. Fixiere eine solche Wurzel r.
@@ -30,3 +39,15 @@ Die 97 Einträge legen die Form der ausgezeichneten Adressen fest. Die übrigen 
 [Adas und Chattys Grenzprofilabgleich](https://github.com/ibenarb/conway99-research/blob/5f5d31eb3de9dc4db3dc246ac720022575c9491f/research/Asymmetrie_Geometrie_20261204/parallel_20261207/abgleich_acht_profile_20261209/BEFUND.md)
 
 [Bisherige Verbote in den freien Außentypen](https://github.com/ibenarb/conway99-research/blob/e2feeeae44aab430290c90a68260f988b6b330fb/research/Asymmetrie_Geometrie_20261204/parallel_20261207/typ65_drei_zeilen_20261209/BEFUND.md)
+
+## Vorschlag aus dem Vergleich der drei Strategievoten
+
+Die Wahl betrifft die nächste Forschungsetappe. Die 97 Typen geben eine Abdeckung. Die Kosten ihrer freien Ergänzung sind offen. Ein Vollausbau lässt sich derzeit aus dem Katalogumfang nicht begründen.
+
+1. **Ada** legt im freien Typ 65 ein Markenpaar mit gemeinsamem inneren Label fest und zerlegt nach der Adresse des einzigen weiteren gemeinsamen Nachbarn. Sie weist lückenlose und disjunkte Abdeckung nach. Bei einer Orbitreduktion muss jede verwendete Umbenennung Typ, Wurzelfilter und das gewählte Paar erhalten.
+2. **Claude** bemisst an derselben Basis die Verzweigung und den Beweisaufwand. Für den Vergleich werden freie Basis, Basis mit dem Filter für dieselbe Wurzel und danach die adressweise zerlegte Basis mit Filter getrennt erfasst. Eine Stichprobe kann lokale Stufengrößen schätzen. Eine globale obere Schranke für den Rest braucht ein eigenes Argument. Die Rekonstruktion aus vollständigen Zeilen mit 30 linear unabhängigen Restvektoren gibt ein hinreichendes Kriterium. Eine einzelne erzwungene Folgezeile ergibt keine universelle Bestimmtheitstiefe.
+3. **Chatty** prüft am selben Paar, ob die Inzidenzen der ganzen 15er-Koklique einen zusätzlichen Familienausschluss oder eine gemeinsame Fortsetzungsbedingung ergeben. Ein angerechneter Fortschritt muss über die bereits im Basismodell erfasste Paargleichung hinausgehen. Ein gefundener Graph wird anhand der vollständigen 99er-Matrix geprüft.
+
+Erfolg ist ein geprüfter Graph oder ein zuvor offener, vollständig und zertifiziert geschlossener Adresszweig bei freien Markenzeilen. Über einen ganzen Typ entscheiden erst alle seine Zweige. Eine Ausweitung auf weitere Typen setzt zusätzlich eine belastbare Bewertung der offenen Zweige einschließlich Beweis- und Prüfkosten voraus. Bei ausschließlich festen ausgeschlossenen Vorlagen oder ausbleibendem Fortschritt bleibt der Wurzeltransport der strukturelle Gegenentwurf. Dafür fehlt weiterhin der Existenzschritt zu einer einzigen fortsetzbaren Abbildung zwischen zwei verschiedenen Wurzeln.
+
+[Forschungsstand vor dem Abgleich](https://github.com/ibenarb/conway99-research/blob/4d83a12f1e311330b3d5c98f1cd8c163d2ad774b/research/Asymmetrie_Geometrie_20261204/parallel_20261207/p2_gesamtschluss_20261209/BEFUND.md)
