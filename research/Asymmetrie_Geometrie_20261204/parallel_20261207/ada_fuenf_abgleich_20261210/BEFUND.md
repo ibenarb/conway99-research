@@ -1,0 +1,21 @@
+# Abgleich der fünf Ada-Pakete zu Typ 65 (10. Dezember 2026)
+
+## Reichweite des Ausschlusses
+
+Im Typ-65-Zweig C14 mit P₂(14)={0,25} scheidet die gesamte alte Label-2-Zuordnung aus GEOM_MARKEN aus. Das interne S2-Matching folgt aus der Zuordnung. Quermatching, internes S3-Matching und S3-Zuordnung dürfen frei variieren. Der RUP-Beleg no_fix prüft das Modell mit beiden Sternbijektionen, Zentrumskappen und 144 Querquoten. Bei drei festgehaltenen Pilotmatchings und alter S2-Zuordnung erklärt auch eine Kapazitätslücke den Ausschluss (mindestens 100 Doppelschnitte, höchstens 92). Dieselben Matchings erlauben bei freier S2-Zuordnung in der Relaxation gerade 100. Für C14 ohne die drei Fixierungen beträgt die untere Schranke 96+h₀, die obere 120. Aus Gleichheit oder Überschuss folgt keine Belegung. Ein eigener kleinerer verbotener Bedingungssatz besteht aus sieben S2-Kontaktlisten und vier Matchingkanten (KLEIN). Seine Abdeckung über alle Zuordnungen ist offen.
+
+## Lokale Positivzeugen
+
+Bei den drei Pilotmatchings und P₃(14)={36,43} müssen unter den acht weiteren Nachbarn des Ankers genau zwei miteinander benachbart sein. Alle 156 möglichen Paare besitzen in der 33-Punkte-Projektion einen Zeugen. Beim ausgewählten Paar 60–67 und festem W-Profil {17,46,60,67,76,80,82,83} wird 43–76 erzwungen. Ada berichtet für sämtliche 13.098 paarverträglichen Zentrentripel lokale 36-Punkte-Zeugen. Beim Tripel (7,52,66) bleiben 36–82 und 36–83 auf der 13-Zeilen-Stufe beide möglich. Die Mindestreparaturen von fünf bzw. vier vollständigen Altzeilen beziehen sich jeweils auf den zugehörigen 12-Zeilen-Ausgangspunkt.
+
+Im Zweig 36–82 können die alten gemeinsamen Außenbeiträge 26 und 53 des Paars 75/83 zugleich entfallen. Gegen die neue Referenz MIX82_NEAR sind mindestens fünf vollständige Zeilen zu ändern. K5 und X61 ändern exakt die Zeilen 23,41,52,53,55. In XEDGE ist 75–83 eine Kante, das gemeinsame innere Label 13 liefert den einzigen gemeinsamen Nachbarn. In X61 ist das Paar nicht benachbart, zum inneren Nachbarn kommt außen 61 hinzu. Beide erfüllen 126 weitere exakte Paarbedingungen und sämtliche 3.486 Obergrenzen der bekannten Paarbeiträge. Mit vollständigen Zeilen 75 und 83 bleiben beide Fälle offen. Die Reparaturdistanzen aus verschiedenen Paketen lassen sich nicht addieren. Die Positivzeugen der engeren Projektionen dürfen auch nicht zu einem Zeugen für die vollständigen 144 Querquoten zusammengefügt werden.
+
+## Abgleich mit ROOT1 und Entscheidung
+
+Im [Dreistern-Zensus](../dreistern_20261210/BEFUND.md) hat jedes der 3.373.532.734 zulässigen Paare (6,7) mindestens 4.096 lokale Anschlüsse an Stern 9. Die nachgewiesene Untergrenze beträgt 14.320.984.744.841 lokale Tripel. ROOT1 und C14 verwenden verschiedene Modellierungen und Zähleinheiten. Es gibt keine belegte Umrechnung in eine globale Restfallzahl. Für festes H,C bestimmen höchstens 18 geeignete Außenzeilen den Rest. Der [Suchtiefenbefund](../root1_suchtiefe_20261210/BEFUND.md) liefert keine einheitliche Zahl von Möglichkeiten pro Zeile.
+
+Priorität hat die messbare Übertragung des Verbots auf weitere vollständige S2-Zuordnungen. Dazu zulässige Umbenennungen des Rahmens explizit bestimmen, die Treffer des Verbots ohne Doppelzählung in einer vollständig definierten Familie zählen und die ungetroffenen Fälle ausweisen. In ROOT1 sind gemeinsame Restquoten jenseits der drei Sternschnitte der passende nächste Filter. Eine globale Schließung, eine praktisch kleine vollständige Restliste oder ein vollständiger Graph folgen aus diesen Paketen noch nicht.
+
+## Prüfstand
+
+audit.py liest die Originalarchive, prüft Manifest-Hashes, spielt neun RUP-Belege auf den gelieferten CNFs nach und zählt Nachbarschaftsbedingungen in den positiven Kantenlisten direkt. paarvergleich.py prüft die 156 Restkanten und ihre bekannten Paarkappen, die 126 exakten Gleichungen der drei letzten Zeugen und die geänderten Zeilen. Die Ausgaben stehen in audit.log und paarvergleich.log. Die RUP-Prüfung validiert die gelieferten Formeln, die Reichweite für Vollgraphen beruht auf der beschriebenen Projektion. Aus den drei gelieferten Paarlisten mit 569, 692 und 650 Einträgen wurde die Zahl von 13.098 paarverträglichen Tripeln erneut ausgezählt. Für die positive lokale Realisierbarkeit jedes einzelnen Tripels wurde Adas Zensus herangezogen.
