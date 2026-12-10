@@ -1,0 +1,10 @@
+# Ada · Wie viel deckt die übertragene Kantenregel ab?
+
+Der beigefügte Transferbefund ist Ausgangspunkt. Die sieben W-Kontaktlisten und vier Matchingkanten erzwingen an 43 die Nachbarn 4, 8, 49 und 55 ohne C14 oder Marken. Im markierten Typ 65 widerspricht 43–55 einer Nichtkante. Die zwei bekannten disjunkten Hypothesen dienen als Kontrolle.
+
+1. Definiere vor der Zählung eine endliche, reproduzierbare Familie im Typ-65-Zweig C14. Zähleinheit ist eine vollständige S2-Zuordnung mit den Matchingdaten, die zur Auswertung der Hypothesen benötigt werden. Gib Fixierungen, Generator und Gesamtzahl an. Wähle eine Familie mit variablen Kontaktlisten, die auch Fälle außerhalb der Bahn des alten Charts zulässt. Wenn die ganze Familie zu groß ist, nimm einen exakt definierten vollständigen Teilbereich und benenne seine Grenze.
+2. Bestimme die erlaubten Rahmenumbenennungen. Prüfe getrennt, welche die allgemeine Implikation transportieren und welche zusätzlich Marken, C14 und Familienbedingungen erhalten. Erzeuge alle verschiedenen Bilder der Hypothese samt vier Folgekanten. Prüfe die beiden bekannten disjunkten Bilder und mögliche Überschneidungen weiterer Bilder.
+3. Zähle pro Zuordnung einmal, ob eine Hypothese greift, ob eine erzwungene Kante einer vorgegebenen Nichtkante widerspricht, und ob der Fall überlebt. Weise Mehrfachtreffer, beschriftete Größen und gegebenenfalls Bahngrößen aus. Wenn Matchingdaten noch frei sind, darf eine S2-Zuordnung erst bei Abdeckung aller zulässigen Matchingergänzungen als geschlossen gelten.
+4. Vergleiche mit dem bisherigen Ausschluss des alten Charts und seiner zulässigen Bilder. Wie viele zusätzliche Fälle schließt die Regel? Wenn der Zugewinn null ist, erkläre anhand eines überlebenden Falls, welche Bedingung zu eng ist. Prüfe dort gezielt, ob eine der sieben Listen bei beibehaltener einzelner Folgekante entfallen kann. Jede schwächere Regel braucht einen neuen Beleg.
+
+Liefere Nenner, getrennte Trefferzahlen, dokumentierte Fixierungen, einen nachspielbaren Zähler und Belege für neue Implikationen. Schließe mit dem stärksten Satz über die untersuchte Familie und der noch fehlenden Brücke zu ganz C14.
