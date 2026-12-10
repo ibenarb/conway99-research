@@ -1,0 +1,9 @@
+# Nachtrag zum gemeinsamen ROOT1/C14-Test
+
+Adas übermittelter Befund vom 10. Dezember 2026 liefert den Ausgangsraum. Von 645.120 beschrifteten Zuordnungen der sieben Partnerpaare bestehen 327.020 die festen Rahmenbedingungen und lokalen Obergrenzen für ROOT1 mit C14 und P₂(2)={0,12}. Für eine Zuordnung hat Ada einen Teilzeugen an sämtlichen 4.851 Paarobergrenzen geprüft. Die Zahlen und die Zeugenprüfung stammen von Ada. In diesem Nachtrag wurde der Zensus nicht erneut ausgeführt.
+
+Adas laufender Auftrag prüft den C14-Zweig mit freiem übrigen Chart. Ein Ausschluss des ganzen Zweigs überträgt sich auf den Schnitt mit ROOT1. Ein positiver Doppelstern braucht einen eigenen Nachweis der Verträglichkeit mit ROOT1 in derselben Beschriftung.
+
+Gemeinsame Folgefrage: Welche der 327.020 beschrifteten Zuordnungen tragen noch einen Doppelstern mit beiden Sternbijektionen und allen 144 Querquoten, wenn er auf denselben Kantenvariablen wie der ROOT1-Rahmen realisiert werden muss? Beginne mit Adas konkretem Teilzeugen als Kontrolle der Übersetzung. Fixiere nur die definierenden Rahmenbedingungen der betreffenden Zuordnung. Zusätzliche Kantenentscheidungen eines einzelnen Teilzeugen bleiben variabel. Verlange Konsistenz zwischen identisch adressierten Einträgen; lasse die übrigen S₂-Listen und ROOT1s C,D im Umfang der gewählten Projektion frei. Dokumentiere die tatsächlich geprüften Bedingungen an C,D. VARall dient als Negativkontrolle.
+
+Eine Zuordnung ist auf dieser Stufe ausgeschlossen, wenn alle ihre Ergänzungen scheitern, und positiv belegt, wenn ein gemeinsamer Zeuge vorliegt. Gezählt wird je Zuordnung einmal. Ein ROOT1-Test mit festem Tripel (0,1900,141) ist ein engerer Kontrollfall. Ein Fehlschlag dort schließt eine Zuordnung mit freiem C nicht aus. In der Auftragsstruktur wird der Schnitt als gemeinsame Auswertung innerhalb der drei Ebenen geführt.
