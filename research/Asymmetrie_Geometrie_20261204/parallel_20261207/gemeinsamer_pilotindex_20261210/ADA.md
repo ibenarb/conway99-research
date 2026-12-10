@@ -1,0 +1,9 @@
+# Ada · Entscheide den freien Doppelstern im Pilotindex
+
+Gemeinsamer Index: Typ 65, P₂(14)={0,25}, P₂(2)={0,12}, F(43)=42, P₃(14)={13,34}. Chatty bearbeitet die ROOT1-spezifischen Orientierungen. Du entscheidest die für sämtliche Orientierungen notwendige Doppelsternfrage mit freiem übrigen Chart. Priorität hat ein übertragbarer Ausschluss oder ein nachgezählter Doppelsternzeuge.
+
+1. Nutze die Nichtkante 2–14 und die Disjunktheit P₃(2)∩{13,34}=∅. Erzeuge für P₃(2) den vollständigen Rest nach Labelquoten und Matchingverboten. Prüfe, welche Restquoten an den vier Ankerkontakten zwingend ausgeschöpft sind. Ermittle kleine gemeinsame Kapazitäts- oder Hall-Widersprüche, die mehrere Unterfälle erfassen. Der abgebrochene FIRST-Lauf ist als offen dokumentiert.
+2. Falls der Index offen bleibt, zerlege ihn nach P₃(2) disjunkt und vollständig. Verwende den geteilten Grundfall und Annahmeliterale bzw. reproduzierbare Teil-CNFs. Berichte je Klasse die stärkste nachgeprüfte Entscheidung; bei einem offenen Fall miss Suchkosten an einem fest definierten Arbeitsquantum. Bei einem Ausschluss prüfe, ob er ohne eine der Fixierungen noch trägt. Bei einem Fund prüfe beide Bijektionen, die 144 Querquoten und die Paarkappen direkt.
+3. Übertrage einen belegten Kern auf die 398 offenen Indizes und zähle zusätzliche Treffer ohne Doppelzählung. Bei einem positiven Doppelstern liefere seine Kantenliste in der gemeinsamen Adressreihenfolge und prüfe seine W-Einzelzeilen. Bei offenem Rest liefere fortsetzbare stabile Fall-IDs und Kostendaten einschließlich schwerer Fälle. Abhängige Folgefragen enden auf dieser dritten Ebene.
+
+Übergabe als ZIP mit Falltabelle, Belegen und direktem Prüfer. Die 32 früheren Zweizeilenorientierungen dienen als Übersetzungskontrolle; ihr konkretes C ist ausgeschlossen. Ryzen wird von Chatty koordiniert.
