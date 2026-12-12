@@ -32,7 +32,7 @@ Können in den 45 Fällen von Claude.csv mit h = 19, P = Q = F und g = 34 die 60
 
        T_vw = z_vᵀ b_w + ε t_v t_w − (3 + 2 vᵀFw − vᵀw)/2.
 
-   Teste paarweise Verträglichkeit bis zum Fixpunkt, Paarbijektionen und gemeinsame Wahl der Vorzeichen. Belege jede ausgeschlossene Klasse durch einen kurzen Widerspruch oder ein Prüfprotokoll. Erste Testinstanz F=2405137698ba, U=1032547698ab.
+   Teste paarweise Verträglichkeit bis zum Fixpunkt, Paarbijektionen und gemeinsame Wahl der Vorzeichen. Belege jede ausgeschlossene Klasse durch einen kurzen Widerspruch oder ein Prüfprotokoll. Erste Testinstanz F=2405137698ba, U=1032546789ab.
 4. Falls die 45 Fälle entschieden sind oder der Rechenteil blockiert ist, prüfe die obere Stufe g = 42. Beschaffe die Primärquelle zur anisotropen Ebene, gib Satz, Seitenzahl, Datensatz und genaue Definition von g an. Liefere eine zusätzliche überprüfbare notwendige Bedingung oder den exakten Punkt, an dem der Schluss abbricht. Ein einzelner 24er-Sternblock hat zwei unabhängige Sternsummen im Kern und kann die Schranke 28 nie verletzen. Prüfe, welche größere Überlappung dafür notwendig wäre.
 
 Nach 48 Stunden Rückgabe als ZIP mit Beweistext, Prüfer, Tabelle pro F,U und ε, Kontrollinstanzen und Laufzeit. Zitiere Originale mit genauer Fundstelle. Ein lokaler Überlebender ist kein 99er.
