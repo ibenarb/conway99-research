@@ -1,5 +1,19 @@
 # Typ 81, Kontaktliste 0: Adas Zwischenstand vom 12. Dezember 2026
 
+## Nachtrag vom 13. Dezember 2026: Lauf beendet, Zweig offen
+
+Der direkte Ada-Lauf endete am 13. Dezember um 03:40 Uhr MEZ nach rund 28½ Stunden am Dateilimit. Die Abschlusskontrolle um 05:23 Uhr MEZ zeigte:
+
+- `Ada.bdrat`: exakt **17.179.869.184 Bytes (16 GiB)**, unverändert aufbewahrt.
+- `solver.exit`: **153**, entsprechend `128 + SIGXFSZ` unter Linux; der Solverprozess war beendet.
+- Letzter protokollierter Stand: **3.303.954 Konflikte**. Kein abschließendes SAT/UNSAT und kein Prüfergebnis. Die unvollständige DRAT-Spur ist kein Zertifikat.
+
+Es wurde **kein Graph gefunden und kein Teilfall ausgeschlossen**. Alle vier Fälle bleiben offen: `[34]`, `[-34,54]`, `[-34,-54,68]` und `[-34,-54,-68,78]`. Es wurde kein neuer Ada-Lauf gestartet. Chattys Komplement ist von diesem Befund nicht betroffen.
+
+Die erste offene Teilentscheidung bleibt `34=1`: Kann ein vollständiger Graph die Kante `(0,2)–(3,4)` enthalten? Bei einer Fortsetzung ist ein separater Lauf für diesen Teilfall mit Beweisaufzeichnung der nächste Schritt, nicht die bloße Wiederholung der gesamten Disjunktion mit höherem Dateilimit.
+
+## Archivierter Stand vom 12. Dezember 2026
+
 **Offen.** Um 09:34 Uhr MEZ rechnete der direkte Ada-Zweig weiter. Es gibt weder einen vollständigen Graphen noch einen unabhängig geprüften Ausschluss. Keiner der vier unten bezeichneten Teilfälle ist abgeschlossen. Dieser Eintrag ergänzt den [gemeinsamen Zwischenstand](ZWISCHENSTAND_20261212.md); er betrifft nicht Chattys Komplementlauf.
 
 ## Exakter Prüfgegenstand
