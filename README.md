@@ -2,7 +2,16 @@
 
 Reproduzierbare Forschungsdokumentation zum Conway-99-Problem.
 
-## Aktueller Stand — 22. November 2026
+## Seidel-Rang 36 · Vorläufige Ankündigung vom 17. Dezember 2026
+
+**[A proposed exclusion of Seidel rank 36 for Conway’s 99-graph](results/rank36/2026-12-17-v0.1/)**  
+Ralph Beckmann · Version 0.1 · *Claim under review*
+
+Die Ankündigung stellt ein rechnergestütztes Argument vor, das für einen stark regulären Graphen mit Parametern $(99,14,1,2)$ den Rang $36$ der Seidel-Matrix $I+2A-J$ über $\mathbb{F}_7$ ausschließen würde. Es setzt keine Symmetrie voraus. Die abschließende Rechnung für die 480 vorgelegten Fälle wurde reproduziert. Die Herleitung der Schranken und die Vollständigkeit der Fallauswahl werden noch geprüft. Die Existenzfrage bleibt offen.
+
+[Ankündigung als PDF](results/rank36/2026-12-17-v0.1/R36_Announcement_20261217.pdf) · [Argument, Vorarbeiten und parallele Arbeiten](results/rank36/2026-12-17-v0.1/Extended_note.md) · [Prüfpaket herunterladen](https://raw.githubusercontent.com/ibenarb/conway99-research/main/results/rank36/2026-12-17-v0.1/R36_Public_v0_1_20261217.zip)
+
+## Stand zum Symmetrieausschluss — 22. November 2026
 
 Der graphbezogene C2-Beweis von Yongxian Zhang (mxym) ist nach unserem Audit und dem positiven KI-gestützten Projektreview angenommen. Zusammen mit Dilan Djematenes C3-Ergebnis und der veröffentlichten Primteilerrestriktion wäre ein srg(99,14,1,2) asymmetrisch; seine Existenz bleibt offen. Fünf zusätzliche Absicherungen werden getrennt durchgeführt. [Prüfstand, Urheberschaft, Grenzen und Arbeitsplan](docs/c2/AUDIT_AND_ASSURANCE_2026-11-22.md). Frühere datierte Offen-Aussagen unten bleiben als historische Berichte erhalten.
 
