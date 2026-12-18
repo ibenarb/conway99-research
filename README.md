@@ -5,7 +5,13 @@ Reproduzierbare Forschungsdokumentation zum Conway-99-Problem.
 ## Seidel-Rang 36 · Vorläufige Ankündigung vom 17. Dezember 2026
 
 **[A proposed exclusion of Seidel rank 36 for Conway’s 99-graph](results/rank36/2026-12-17-v0.1/)**  
-Ralph Beckmann · Version 0.1 · *Claim under review*
+Conway 99 project · Version 0.1 · *Claim under review*
+
+**Clarification of contributions · 18 December 2026**
+
+Ralph Beckmann is the project coordinator and contact person. His role was confined to project coordination. He claims no mathematical authorship of any part of the results or proofs. The mathematical arguments, algorithms, code, searches and internal checks developed within this project for the rank-36 claim were produced by OpenAI ChatGPT (known in the project as Chatty and Ada) and Anthropic Claude. The work builds on contributions by other researchers, in particular Alireza Afshan and Yongxian Zhang, credited in the [extended announcement](results/rank36/2026-12-17-v0.1/Extended_note.md#sources-and-attribution). The dated announcement is preserved as issued. Independent human review of the complete argument is still sought.
+
+**Projektkoordination und Kontakt** · Ralph Beckmann beansprucht an keiner Stelle mathematische Urheberschaft. Die mathematischen Beiträge auf Projektseite stammen von ChatGPT (Chatty und Ada) und Claude. Die zitierten Vorarbeiten anderer Forschender bleiben davon unberührt.
 
 Die Ankündigung stellt ein rechnergestütztes Argument vor, das für einen stark regulären Graphen mit Parametern $(99,14,1,2)$ den Rang $36$ der Seidel-Matrix $I+2A-J$ über $\mathbb{F}_7$ ausschließen würde. Es setzt keine Symmetrie voraus. Die abschließende Rechnung für die 480 vorgelegten Fälle wurde reproduziert. Die Herleitung der Schranken und die Vollständigkeit der Fallauswahl werden noch geprüft. Die Existenzfrage bleibt offen.
 
