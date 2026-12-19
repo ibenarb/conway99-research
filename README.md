@@ -2,6 +2,18 @@
 
 Reproduzierbare Forschungsdokumentation zum Conway-99-Problem.
 
+## Seidel-Rang 36 · Öffentliche Prüffassung 1.0 vom 19. Dezember 2026
+
+**[A proposed exclusion of Seidel rank 36 for Conway’s 99-graph](results/rank36/2026-12-19-v1.0/)** · *Unrefereed · Independent checks invited*
+
+[Proof · 65 pages](results/rank36/2026-12-19-v1.0/rank36.pdf) · [Verification guide · 27 pages](results/rank36/2026-12-19-v1.0/verification.pdf) · [Code and all replay records](https://raw.githubusercontent.com/ibenarb/conway99-research/main/results/rank36/2026-12-19-v1.0/Conway99_R36_Public_1.0.zip) · [SHA-256](results/rank36/2026-12-19-v1.0/SHA256SUMS) · [Review questions](results/rank36/2026-12-19-v1.0/REVIEW.md) · [Report an issue](https://github.com/ibenarb/conway99-research/issues)
+
+We propose that $I+2A-J$ cannot have rank 36 over $\mathbb F_7$ for a strongly regular graph with parameters $(99,14,1,2)$. We invite independent checks of the reductions, search completeness and exact computations. The general existence question remains open.
+
+Die neue Nachrechnung umfasst alle 52.047 Intervalle der 016-Sternprüfung. Beide Endprüfer bestätigten die 480 Vorkommen. Keine der 1.059.791 geprüften Erweiterungen hatte Rang höchstens 36. Im Fall ohne Norm-16-Vektor führen die vorgeschlagenen Schranken für Norm 18 auf mindestens 6.254 und höchstens 6.160 Vorzeichenpaare. Die vollständige Beweiskette steht zur externen Prüfung.
+
+Ralph Beckmann ist ausschließlich Projektkoordinator und Kontaktperson. Er beansprucht keinerlei mathematische Urheberschaft. Die mathematischen Beiträge auf Projektseite stammen von OpenAI ChatGPT (Chatty und Ada) und Anthropic Claude. [Vorarbeiten und Zuschreibungen](results/rank36/2026-12-19-v1.0/SOURCES.md) · [Reichweite der Nachrechnung](results/rank36/2026-12-19-v1.0/REPLAY.md)
+
 ## Seidel-Rang 36 · Vorläufige Ankündigung vom 17. Dezember 2026
 
 **[A proposed exclusion of Seidel rank 36 for Conway’s 99-graph](results/rank36/2026-12-17-v0.1/)**  
