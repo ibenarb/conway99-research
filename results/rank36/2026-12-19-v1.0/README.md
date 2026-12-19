@@ -6,7 +6,7 @@
 
 Can a strongly regular graph with parameters $(99,14,1,2)$ have Seidel rank 36 over $\mathbb F_7$? We propose a computer-assisted proof that the answer is **no**. For the adjacency matrix $A$ we use $S=I+2A-J$. The argument imposes no symmetry assumption. It addresses this rank alone and leaves the general existence question open.
 
-**Archive withdrawn · 19 December 2026.** Microsoft Defender flagged two copies of `01_Hauptpruefer.js` in the initial ZIP as `Trojan:Script/Wacatac.H!ml` during a download test. Do not download, restore or run that ZIP, including copies in the history. The cause is under investigation. The proof and verification guide remain open for review.
+**Archive withdrawn · 19 December 2026.** Microsoft Defender flagged two copies of `01_Hauptpruefer.js` in the initial ZIP as `Trojan:Script/Wacatac.H!ml` during a download test. Do not download, restore or run that ZIP, including copies in the history. The cause is unresolved. Please use [version 1.0.1](../2026-12-19-v1.0.1/) for review. The [release notes](../2026-12-19-v1.0.1/CHANGES.md) describe what was removed and checked.
 
 ## Where the argument could fail
 
