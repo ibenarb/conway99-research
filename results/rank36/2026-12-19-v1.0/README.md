@@ -2,9 +2,11 @@
 
 **Public review version 1.0 · 19 December 2026 · Unrefereed**
 
-[Read the proof](rank36.pdf) · [Verification guide](verification.pdf) · [Download the complete package](https://raw.githubusercontent.com/ibenarb/conway99-research/main/results/rank36/2026-12-19-v1.0/Conway99_R36_Public_1.0.zip) · [Review questions](REVIEW.md) · [Submit a report](https://github.com/ibenarb/conway99-research/issues/new?title=R36%201.0%20review%20%E2%80%94%20)
+[Read the proof](rank36.pdf) · [Verification guide](verification.pdf) · [Review questions](REVIEW.md) · [Submit a report](https://github.com/ibenarb/conway99-research/issues/new?title=R36%201.0%20review%20%E2%80%94%20)
 
 Can a strongly regular graph with parameters $(99,14,1,2)$ have Seidel rank 36 over $\mathbb F_7$? We propose a computer-assisted proof that the answer is **no**. For the adjacency matrix $A$ we use $S=I+2A-J$. The argument imposes no symmetry assumption. It addresses this rank alone and leaves the general existence question open.
+
+**Archive withdrawn · 19 December 2026.** Microsoft Defender flagged two copies of `01_Hauptpruefer.js` in the initial ZIP as `Trojan:Script/Wacatac.H!ml` during a download test. Do not download, restore or run that ZIP, including copies in the history. The cause is under investigation. The proof and verification guide remain open for review.
 
 ## Where the argument could fail
 
@@ -26,22 +28,7 @@ A report on one lemma, an exact witness, a failed reproduction or a missing attr
 | [REPLAY.md](REPLAY.md) | Coverage and provenance of the full single-star replay |
 | [CHECKS.md](CHECKS.md) and [RUNS.md](RUNS.md) | Internal comparisons, disagreements resolved and limits of each check |
 | [SOURCES.md](SOURCES.md) | Earlier work and contributions, with pinned revisions |
-| [Complete ZIP](https://raw.githubusercontent.com/ibenarb/conway99-research/main/results/rank36/2026-12-19-v1.0/Conway99_R36_Public_1.0.zip) | Both PDFs, TeX, source code, inputs, logs, all 52,047 replay results and a SHA-256 manifest |
 
-## First checks after extraction
-
-Verify the downloaded ZIP against the adjacent `SHA256SUMS` in the [release directory](https://github.com/ibenarb/conway99-research/tree/main/results/rank36/2026-12-19-v1.0). Extract into an empty directory. From its top level run the following separately on a compatible Linux system with Python 3.10 or later and assertions enabled.
-
-```sh
-sha256sum -c SHA256SUMS
-python3 -B verify.py check
-python3 -B check_replay.py
-python3 -B certificate.py
-```
-
-These commands check stored evidence and exact arithmetic. For fresh computation of the two endpoint tests use `python3 -B verify.py schluss --jobs 4`. For the full guarded search use `python3 -B verify.py alle_sterne --jobs 4` in a fresh extraction. Read the guide before running native code. Some stages require hours, additional tools and substantial local storage. All 52,047 addresses are covered in the new replay. Whether the reductions and the programs cover every hypothetical graph still requires independent scrutiny.
-
-The PDFs use pdfLaTeX with the 11-point article class and left-aligned equations. On a complete TeX installation run `pdflatex -halt-on-error rank36.tex` and `pdflatex -halt-on-error verification.tex` three times each. No shell escape is needed. Verify the distributed hashes before rebuilding.
 
 ## Contributions and status
 

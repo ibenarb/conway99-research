@@ -6,7 +6,9 @@ Reproduzierbare Forschungsdokumentation zum Conway-99-Problem.
 
 **[A proposed exclusion of Seidel rank 36 for Conway’s 99-graph](results/rank36/2026-12-19-v1.0/)** · *Unrefereed · Independent checks invited*
 
-[Proof · 65 pages](results/rank36/2026-12-19-v1.0/rank36.pdf) · [Verification guide · 27 pages](results/rank36/2026-12-19-v1.0/verification.pdf) · [Code and all replay records](https://raw.githubusercontent.com/ibenarb/conway99-research/main/results/rank36/2026-12-19-v1.0/Conway99_R36_Public_1.0.zip) · [SHA-256](results/rank36/2026-12-19-v1.0/SHA256SUMS) · [Review questions](results/rank36/2026-12-19-v1.0/REVIEW.md) · [Report an issue](https://github.com/ibenarb/conway99-research/issues)
+[Proof · 65 pages](results/rank36/2026-12-19-v1.0/rank36.pdf) · [Verification guide · 27 pages](results/rank36/2026-12-19-v1.0/verification.pdf) · [SHA-256](results/rank36/2026-12-19-v1.0/SHA256SUMS) · [Review questions](results/rank36/2026-12-19-v1.0/REVIEW.md) · [Report an issue](https://github.com/ibenarb/conway99-research/issues)
+
+**Archive withdrawn · 19 December 2026.** Microsoft Defender flagged two copies of `01_Hauptpruefer.js` in the initial ZIP as `Trojan:Script/Wacatac.H!ml` during a download test. Do not download, restore or run that ZIP, including copies in the history. The cause is under investigation. The proof and verification guide remain open for review.
 
 We propose that $I+2A-J$ cannot have rank 36 over $\mathbb F_7$ for a strongly regular graph with parameters $(99,14,1,2)$. We invite independent checks of the reductions, search completeness and exact computations. The general existence question remains open.
 
