@@ -12,7 +12,12 @@ Reproduzierbare Forschungsdokumentation zum Conway-99-Problem.
 
 We propose that $I+2A-J$ cannot have rank 36 over $\mathbb F_7$ for a strongly regular graph with parameters $(99,14,1,2)$. We invite independent checks of the reductions, search completeness and exact computations. The general existence question remains open.
 
-Die neue Nachrechnung umfasst alle 52.047 Intervalle der 016-Sternprüfung. Beide Endprüfer bestätigten die 480 Vorkommen. Keine der 1.059.791 geprüften Erweiterungen hatte Rang höchstens 36. Im Fall ohne Norm-16-Vektor führen die vorgeschlagenen Schranken für Norm 18 auf mindestens 6.254 und höchstens 6.160 Vorzeichenpaare. Die vollständige Beweiskette steht zur externen Prüfung.
+**[Internal review completed · 21 December 2026](results/rank36/2026-12-21-internal-review/)** · [Reproducible checks and scope](results/rank36/2026-12-21-internal-review/#how-to-check-the-supplement)
+
+Die interne Gegenprüfung beider Beweiszweige ist abgeschlossen. Wir haben keinen tragenden Fehler gefunden. Die veröffentlichte Fassung 1.0.1 bleibt unverändert und steht weiter zur externen Prüfung.
+
+- **Mit einem Norm-16-Feld** haben wir die Erzeugung der Eingaben in § 7 separat nachvollzogen. Der dokumentierte Lauf über 52.047 Intervalle ergab 480 Vorkommen. Keine der 1.059.791 geprüften Erweiterungen hatte Rang höchstens 36. Die interne Gegenprüfung hat einen Teil der vorangehenden Verwerfungen anhand der Quellen und Protokolle kontrolliert. Sie hat diese Entscheidungen nicht sämtlich mit einem zweiten Programm wiederholt.
+- **Ohne Norm-16-Feld** beziehen sich die beiden bedingten Schranken auf dieselbe Größe. Für die Anzahl der Norm-18-Felder bis auf das Vorzeichen ergäben sich mindestens 6.254 und höchstens 6.160.
 
 Ralph Beckmann ist ausschließlich Projektkoordinator und Kontaktperson. Er beansprucht keinerlei mathematische Urheberschaft. Die mathematischen Beiträge auf Projektseite stammen von OpenAI ChatGPT (Chatty und Ada) und Anthropic Claude. [Vorarbeiten und Zuschreibungen](results/rank36/2026-12-19-v1.0.1/SOURCES.md) · [Reichweite der Nachrechnung](results/rank36/2026-12-19-v1.0.1/REPLAY.md)
 
