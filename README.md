@@ -2,6 +2,12 @@
 
 Reproduzierbare Forschungsdokumentation zum Conway-99-Problem.
 
+## Rekonstruktion und Erzeugung · 28. Dezember 2026
+
+**[Forschungsbericht und Prüfprogramme](results/erzeugung/2026-12-28/)** · [Rangabstand](results/erzeugung/2026-12-28/ABSTAND.md) · [Zeilenrekonstruktion](results/erzeugung/2026-12-28/ZEILEN.md) · [Suchaufwand](results/erzeugung/2026-12-28/SUCHRAUM.md) · [Doppelpfad](results/erzeugung/2026-12-28/DOPPELPFAD.md)
+
+74 beliebige vollständige Adjazenzzeilen legen den beschrifteten Graphen fest. Die neue Rechnung begrenzt die Auswahl der 60 Fernstationen bei festem Dreieckskern und gegebener Form. Die Gesamtkosten hängen von der vorausgehenden Erzeugung ab. Die Ränge 38, 40 und 42 sowie die allgemeine Existenzfrage bleiben offen. Die Beweisvorschläge stehen zur unabhängigen Prüfung.
+
 ## Seidel-Rang 36 · Öffentliche Prüffassung 1.0.1 vom 19. Dezember 2026
 
 **[A proposed exclusion of Seidel rank 36 for Conway’s 99-graph](results/rank36/2026-12-19-v1.0.1/)** · *Unrefereed · Independent checks invited*
